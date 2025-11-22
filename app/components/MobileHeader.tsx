@@ -28,10 +28,10 @@ export default function MobileHeader({ steps, currentStep }: MobileHeaderProps) 
 					<div key={step.number} className="flex flex-col items-center">
 						<div
 							className={`w-10 h-10 rounded-full border-2 flex items-center justify-center font-bold transition-colors text-sm ${currentStep === step.number || (currentStep === 5 && step.number === 4)
-									? "bg-blue-300 border-blue-300 text-blue-950"
-									: currentStep > step.number
-										? "border-white bg-transparent text-white"
-										: "border-white text-white bg-transparent"
+								? "bg-blue-300 border-blue-300 text-blue-950"
+								: currentStep > step.number
+									? "border-white bg-transparent text-white"
+									: "border-white text-white bg-transparent"
 								}`}
 						>
 							{step.number}

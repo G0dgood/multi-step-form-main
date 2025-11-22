@@ -26,10 +26,10 @@ export default function Sidebar({ steps, currentStep }: SidebarProps) {
 					<div key={step.number} className="flex items-center gap-4">
 						<div
 							className={`w-10 h-10 rounded-full border-2 flex items-center justify-center font-bold transition-colors text-sm ${currentStep === step.number || (currentStep === 5 && step.number === 4)
-									? "bg-blue-300 border-blue-300 text-blue-950"
-									: currentStep > step.number
-										? "border-white bg-transparent text-white"
-										: "border-white text-white bg-transparent"
+								? "bg-blue-300 border-blue-300 text-blue-950"
+								: currentStep > step.number
+									? "border-white bg-transparent text-white"
+									: "border-white text-white bg-transparent"
 								}`}
 						>
 							{step.number}

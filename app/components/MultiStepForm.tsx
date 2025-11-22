@@ -111,7 +111,7 @@ export default function MultiStepForm() {
 
 	return (
 		<div className="min-h-screen bg-blue-100 md:flex md:items-center md:justify-center md:p-4">
-			<div className="bg-white md:rounded-xl md:shadow-lg w-full md:max-w-4xl md:overflow-hidden flex flex-col md:flex-row">
+			<div className="bg-white md:rounded-xl md:shadow-lg w-full md:max-w-4xl md:overflow-hidden flex flex-col md:flex-row md:p-6">
 				{/* Mobile Header */}
 				<MobileHeader steps={steps} currentStep={currentStep} />
 
